@@ -1,0 +1,6 @@
+{
+  "name": "MEDICARE 3D",
+  "description": "Premium private medical clinic digital platform for Uzbekistan and international patients featuring interactive 3D medical visualizations, 12 specialist departments, doctor directory, online appointment booking, patient portal, and admin prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
